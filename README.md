@@ -4,12 +4,12 @@ Herramienta web (Opción 3 del concurso «Herramientas para Introducción al An�
 Universidad Nacional de Colombia, Sede Medellín). Ordena un conjunto finito de alternativas evaluadas en varios
 criterios con **AHP** y con **programación de compromiso discreta**, y compara ambos resultados.
 
-**Aplicación publicada:** `[COMPLETAR: enlace de Streamlit Community Cloud]`
+**Aplicación publicada:** `https://ahp-compromiso-iad.streamlit.app/`
 
 ## Ejecutar
 
 - **En la web:** abrir el enlace de arriba (no requiere instalar nada).
-- **En local:** `pip install -r requirements.txt` y luego `streamlit run app.py`.
+- **En local:** `pip install -r requirements.txt` y luego `python -m streamlit run app.py` (Python 3.10+, Streamlit ≥ 1.51).
 - **Publicar (Streamlit Community Cloud, gratis):** subir esta carpeta a un repositorio de GitHub público,
   entrar a share.streamlit.io, elegir el repositorio y `app.py` como archivo principal.
 
